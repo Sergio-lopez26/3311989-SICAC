@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- /res/android -> es para componentes nativos -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:app="http://schemas.android.com/apk/res-auto"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="32dp"
+              android:background="#d9ecff">
+    <!--android:gravity="center"-->
+
+    <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="70dp"
+            android:layout_marginBottom="30dp"
+            android:src="@drawable/logo"
+            android:contentDescription="Logo de Sicac"/>
+    <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:layout_gravity="center_horizontal"
+            android:text="Registro de Usuarios"
+            android:textSize="24dp"
+            android:textStyle="bold"
+            android:textColor="#103e6e"/>
+    <TextView
+            android:id="@+id/textView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:text="Por favor completar los campos con sus respectivos datos"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:textColor="#103e6e"/>
+
+    <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/etEmailN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Digite el Email"
+            android:paddingStart="16dp"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp"
+            android:textColor="#000000"
+            android:background="@drawable/input_preingreso"
+            android:textCursorDrawable="@null"
+            android:minHeight="48dp"/> <!-- hint -> importante -->
+
+    <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:hintEnabled="false"
+            app:boxBackgroundMode="none"
+            app:endIconMode="password_toggle"
+            app:endIconTint="#103e6e">
+
+        <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPasswordN"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:hint="Digite la Contraseña"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:inputType="textPassword"
+                android:textColor="#000000"
+                android:textColorHint="#6C757D"
+                android:background="@drawable/input_preingreso"
+                android:textCursorDrawable="@null" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:hintEnabled="false"
+            app:boxBackgroundMode="none"
+            app:endIconMode="password_toggle"
+            app:endIconTint="#103e6e">
+
+        <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPasswordNConfirmar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:hint="Confirmar Contraseña"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:inputType="textPassword"
+                android:textColor="#000000"
+                android:textColorHint="#6C757D"
+                android:background="@drawable/input_preingreso"
+                android:textCursorDrawable="@null" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+        <Button
+                android:id="@+id/btnRegistrar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Registrar"
+                android:background="@drawable/boton_verde"
+                app:backgroundTint="@null"
+                android:textColor="#FFFFFF"/>
+
+        <Button
+                android:id="@+id/btnCancelar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Cancelar"
+                android:background="@drawable/boton_rojo"
+                app:backgroundTint="@null"
+                android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+    <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"/> <!-- Esto es para ocultarlo al inicio del login -->
+</LinearLayout>
