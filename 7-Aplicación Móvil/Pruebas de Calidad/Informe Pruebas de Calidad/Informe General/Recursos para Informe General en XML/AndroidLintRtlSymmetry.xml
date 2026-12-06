@@ -1,0 +1,236 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>94</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>125</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>163</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>208</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>253</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>94</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>125</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>155</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>185</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>223</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>92</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>123</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>154</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>193</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/login.xml</file>
+  <line>37</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/login.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>48</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml</file>
+  <line>62</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml</file>
+  <line>93</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml" />
+  <problem_class id="AndroidLintRtlSymmetry" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Padding and margin symmetry</problem_class>
+  <hints />
+  <description>&lt;html&gt;When you define &lt;code&gt;paddingStart&lt;/code&gt; you should probably also define &lt;code&gt;paddingEnd&lt;/code&gt; for right-to-left symmetry&lt;/html&gt;</description>
+  <highlighted_element>android:paddingStart</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>20</length>
+</problem>
+</problems>

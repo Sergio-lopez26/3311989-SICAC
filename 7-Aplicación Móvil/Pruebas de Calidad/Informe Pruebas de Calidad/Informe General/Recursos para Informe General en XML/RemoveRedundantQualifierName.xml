@@ -1,0 +1,80 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>172</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void mostrarModalElegirRol(com.example.sicac.data.remote.models.UsuarioMultiRolData usuarioReal)" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>Context</highlighted_element>
+  <language>kotlin</language>
+  <offset>55</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>256</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void guardarSesionLocal(int id, java.lang.String email, java.lang.String nombre, java.lang.String rol)" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>Context</highlighted_element>
+  <language>kotlin</language>
+  <offset>47</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuAdmin.kt</file>
+  <line>231</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.menu.ActivityMenuAdmin void cerrarSesion()" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>android.content.Context</highlighted_element>
+  <language>kotlin</language>
+  <offset>47</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt</file>
+  <line>132</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.menu.ActivityMenuMedico void cerrarSesion()" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>android.content.Context</highlighted_element>
+  <language>kotlin</language>
+  <offset>47</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuPaciente.kt</file>
+  <line>185</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.menu.ActivityMenuPaciente void cerrarSesion()" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>android.content.Context</highlighted_element>
+  <language>kotlin</language>
+  <offset>47</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarPaciente.kt</file>
+  <line>233</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.RegistrarPaciente void validarYRegistrarPaciente()" />
+  <problem_class id="RemoveRedundantQualifierName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant qualifier name</problem_class>
+  <description>Remove redundant qualifier name</description>
+  <highlighted_element>android.app</highlighted_element>
+  <language>kotlin</language>
+  <offset>20</offset>
+  <length>11</length>
+</problem>
+</problems>

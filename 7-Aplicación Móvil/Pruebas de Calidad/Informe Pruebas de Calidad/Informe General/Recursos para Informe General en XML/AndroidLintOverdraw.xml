@@ -1,0 +1,366 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/agendar_cita.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/agendar_cita.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/consultar_agenda.xml</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/consultar_agenda.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_rol_usuario.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_rol_usuario.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/inicio_admin.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/inicio_admin.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/inicio_medico.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/inicio_medico.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/inicio_paciente.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/inicio_paciente.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/login.xml</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/login.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/mis_citas.xml</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/mis_citas.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/mis_pagos.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/mis_pagos.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/realizar_pago.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/realizar_pago.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/recuperar_contrasena.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>14</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#d9ecff&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#d9ecff&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>39</offset>
+  <length>28</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/ver_historial.xml</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/ver_historial.xml" />
+  <problem_class id="AndroidLintOverdraw" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Overdraw: Painting regions more than once</problem_class>
+  <hints />
+  <description>&lt;html&gt;Possible overdraw: Root element paints background &lt;code&gt;#F4F6F9&lt;/code&gt; with a theme that also paints a background (inferred theme is &lt;code&gt;@style/Theme.Sicac&lt;/code&gt;)&lt;/html&gt;</description>
+  <highlighted_element>android:background=&quot;#F4F6F9&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>28</length>
+</problem>
+</problems>

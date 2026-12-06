@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/Formatos.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.FormatosKt java.lang.String formatoPrecio(java.lang.Double valor)" />
+  <problem_class id="CanUnescapeDollarLiteral" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Redundant escaped dollar characters in string literals</problem_class>
+  <description>Escaped dollar characters in the string can be simplified</description>
+  <highlighted_element>\$</highlighted_element>
+  <language>kotlin</language>
+  <offset>39</offset>
+  <length>2</length>
+</problem>
+</problems>

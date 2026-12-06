@@ -1,0 +1,80 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml</file>
+  <line>156</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>164</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>217</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>238</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>291</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml</file>
+  <line>52</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml" />
+  <problem_class id="AndroidLintAutofill" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use Autofill</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing &lt;code&gt;autofillHints&lt;/code&gt; attribute&lt;/html&gt;</description>
+  <highlighted_element>EditText</highlighted_element>
+  <language>XML</language>
+  <offset>9</offset>
+  <length>8</length>
+</problem>
+</problems>

@@ -1,0 +1,67 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarMedicos.kt</file>
+  <line>236</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarMedicos void actualizar()" />
+  <problem_class id="ReplaceIsEmptyWithIfEmpty" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">'if' condition can be replaced with lambda call</problem_class>
+  <description>Replace with 'ifEmpty {...}'</description>
+  <highlighted_element>if (pass.isEmpty()) null else pass</highlighted_element>
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>34</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPacientes.kt</file>
+  <line>262</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarPacientes void actualizar()" />
+  <problem_class id="ReplaceIsEmptyWithIfEmpty" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">'if' condition can be replaced with lambda call</problem_class>
+  <description>Replace with 'ifEmpty {...}'</description>
+  <highlighted_element>if (pass.isEmpty()) null else pass</highlighted_element>
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>34</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilMedico.kt</file>
+  <line>189</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarPerfilMedico void actualizar()" />
+  <problem_class id="ReplaceIsEmptyWithIfEmpty" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">'if' condition can be replaced with lambda call</problem_class>
+  <description>Replace with 'ifEmpty {...}'</description>
+  <highlighted_element>if (pass.isEmpty()) null else pass</highlighted_element>
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>34</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilPaciente.kt</file>
+  <line>206</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarPerfilPaciente void actualizar()" />
+  <problem_class id="ReplaceIsEmptyWithIfEmpty" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">'if' condition can be replaced with lambda call</problem_class>
+  <description>Replace with 'ifEmpty {...}'</description>
+  <highlighted_element>if (pass.isEmpty()) null else pass</highlighted_element>
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>34</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorServicios.kt</file>
+  <line>41</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestorServicios void onBindViewHolder(com.example.sicac.ui.GestorServicios.ServicioViewHolder holder, int position)" />
+  <problem_class id="ReplaceIsEmptyWithIfEmpty" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">'if' condition can be replaced with lambda call</problem_class>
+  <description>Replace with 'ifBlank {...}'</description>
+  <highlighted_element>if (s.procedimiento.isBlank()) &quot;—&quot; else s.procedimiento</highlighted_element>
+  <language>kotlin</language>
+  <offset>56</offset>
+  <length>55</length>
+</problem>
+</problems>

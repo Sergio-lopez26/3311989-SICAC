@@ -1,0 +1,1 @@
+C:\Users\User\IdeaProjects\sicac test\app\build\reports\androidTests\connected\debug

@@ -1,0 +1,1838 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/LoginRepository.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.LoginRepository LoginRepository(com.example.sicac.data.LoginDataSource dataSource)" />
+  <language>kotlin</language>
+  <offset>21</offset>
+  <length>41</length>
+  <highlighted_element>(private val dataSource: LoginDataSource)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>All constructor usages are not reachable from the entry points.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/CitaApi.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.CitaApi java.lang.Object citasDePaciente(int idPaciente, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>91</length>
+  <highlighted_element>// Devuelve {&quot;agendamientos&quot;:[...], &quot;status&quot;:200} (incluye medico_nombre, tipo_cita y pago)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/CitaApi.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.CitaApi java.lang.Object citasDeMedico(int idMedico, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>42</length>
+  <highlighted_element>// Devuelve un arreglo de citas del médico</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/CitaApi.kt</file>
+  <line>22</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.CitaApi java.lang.Object agendarCita(com.example.sicac.data.remote.models.CitaNueva cita, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>13</length>
+  <highlighted_element>@POST(&quot;cita&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/CitaApi.kt</file>
+  <line>25</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.CitaApi java.lang.Object actualizarCita(int id, com.example.sicac.data.remote.models.CitaNueva cita, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>65</length>
+  <highlighted_element>// El backend exige todos los campos aunque solo cambie el estado</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/CitaApi.kt</file>
+  <line>29</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.CitaApi java.lang.Object obtenerTiposCita(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.TipoCita&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>17</length>
+  <highlighted_element>@GET(&quot;tipo_cita&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MapaDentalApi.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MapaDentalApi java.lang.Object obtenerMapas(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.MapaDental&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>78</length>
+  <highlighted_element>// Si no hay registros Laravel responde 404 con un objeto (no una lista vacía)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MapaDentalApi.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MapaDentalApi java.lang.Object registrarMapa(com.example.sicac.data.remote.models.MapaDental mapa, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.MapaDentalResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>20</length>
+  <highlighted_element>@POST(&quot;mapa_dental&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MapaDentalApi.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MapaDentalApi java.lang.Object actualizarMapa(int id, com.example.sicac.data.remote.models.MapaDental mapa, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.MapaDentalResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>24</length>
+  <highlighted_element>@PUT(&quot;mapa_dental/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MedicoApi.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MedicoApi java.lang.Object obtenerMedicos(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.Medico&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>122</length>
+  <highlighted_element>//Le indicamos a Retrofit que haga una petición GET acompañado de la direccion, osea https://../api/...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MedicoApi.kt</file>
+  <line>17</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MedicoApi java.lang.Object obtenerTiposDocumento(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.TipoDocumento&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>22</length>
+  <highlighted_element>@GET(&quot;tipo_documento&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MedicoApi.kt</file>
+  <line>20</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MedicoApi java.lang.Object actualizarMedico(int id, com.example.sicac.data.remote.models.Medico medico, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.MedicoUpdateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>19</length>
+  <highlighted_element>@PUT(&quot;medico/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/MedicoApi.kt</file>
+  <line>26</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.MedicoApi java.lang.Object crearMedico(com.example.sicac.data.remote.models.Medico medico, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.MedicoCreateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>15</length>
+  <highlighted_element>@POST(&quot;medico&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PagoApi.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PagoApi java.lang.Object obtenerMetodosPago(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.MetodoPago&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>19</length>
+  <highlighted_element>@GET(&quot;metodo_pago&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PagoApi.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PagoApi java.lang.Object registrarPago(com.example.sicac.data.remote.models.PagoNuevo pago, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>13</length>
+  <highlighted_element>@POST(&quot;pago&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PasswordApi.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PasswordApi java.lang.Object solicitarCodigo(java.util.Map&lt;java.lang.String,java.lang.String&gt; datos, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>24</length>
+  <highlighted_element>@POST(&quot;password/olvido&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PasswordApi.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PasswordApi java.lang.Object restablecer(java.util.Map&lt;java.lang.String,java.lang.String&gt; datos, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.google.gson.JsonElement&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>29</length>
+  <highlighted_element>@POST(&quot;password/restablecer&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PiezaDentalApi.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PiezaDentalApi java.lang.Object obtenerPiezasPorMapa(int idMapa, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.PiezasPorMapaResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>34</length>
+  <highlighted_element>@GET(&quot;pieza_dental/mapa/{idMapa}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PiezaDentalApi.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PiezaDentalApi java.lang.Object registrarPieza(com.example.sicac.data.remote.models.PiezaDental pieza, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.PiezaDentalResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>21</length>
+  <highlighted_element>@POST(&quot;pieza_dental&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/PiezaDentalApi.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.PiezaDentalApi java.lang.Object actualizarPieza(int id, com.example.sicac.data.remote.models.PiezaDental pieza, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.PiezaDentalResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>25</length>
+  <highlighted_element>@PUT(&quot;pieza_dental/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolApi.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolApi java.lang.Object obtenerRol(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.Rol&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>116</length>
+  <highlighted_element>//Le indica a Retrofit que haga una petición GET acompañado de la direccion, osea https://../api/rol...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolApi.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolApi java.lang.Object actualizarRol(int id, com.example.sicac.data.remote.models.Rol rol, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolUpdateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>16</length>
+  <highlighted_element>@PUT(&quot;rol/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolApi.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolApi java.lang.Object crearRol(com.example.sicac.data.remote.models.Rol rol, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolCreateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>12</length>
+  <highlighted_element>@POST(&quot;rol&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolApi.kt</file>
+  <line>26</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolApi java.lang.Object eliminarRol(int id, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolDeleteResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>19</length>
+  <highlighted_element>@DELETE(&quot;rol/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolUsuarioApi.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolUsuarioApi java.lang.Object obtenerRolUsuario(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.RolUsuario&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>124</length>
+  <highlighted_element>//Le indica a Retrofit que haga una petición GET acompañado de la direccion, osea https://../api/rol...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolUsuarioApi.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolUsuarioApi java.lang.Object crearRolUsuario(com.example.sicac.data.remote.models.RolUsuario rol_usuario, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolUsuarioCreateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>20</length>
+  <highlighted_element>@POST(&quot;rol_usuario&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolUsuarioApi.kt</file>
+  <line>20</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolUsuarioApi java.lang.Object eliminarRolUsuario(int idRol, int idUsuario, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolUsuarioDeleteResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>44</length>
+  <highlighted_element>@DELETE(&quot;rol_usuario/{id_rol}/{id_usuario}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/ServicioApi.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.ServicioApi java.lang.Object obtenerServicios(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.Servicio&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>78</length>
+  <highlighted_element>// Si no hay registros Laravel responde 404 con un objeto (no una lista vacía)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/ServicioApi.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.ServicioApi java.lang.Object registrarServicio(com.example.sicac.data.remote.models.Servicio servicio, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.ServicioResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>17</length>
+  <highlighted_element>@POST(&quot;servicio&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/ServicioApi.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.ServicioApi java.lang.Object actualizarServicio(int id, com.example.sicac.data.remote.models.Servicio servicio, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.ServicioResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>21</length>
+  <highlighted_element>@PUT(&quot;servicio/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object obtenerTiposDocumento(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.TipoDocumento&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>127</length>
+  <highlighted_element>//Le indica a Retrofit que haga una petición GET acompañado de la direccion, osea https://../api/tip...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>16</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object actualizarTipoDoc(int id, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoDocUpdateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>27</length>
+  <highlighted_element>@PUT(&quot;tipo_documento/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>22</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object crearTipoDoc(com.example.sicac.data.remote.models.TipoDocumento tipo_documento, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoDocCreateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>23</length>
+  <highlighted_element>@POST(&quot;tipo_documento&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>27</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object eliminarTipoDoc(int id, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoDocDeleteResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>30</length>
+  <highlighted_element>@DELETE(&quot;tipo_documento/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoServicioApi.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoServicioApi java.lang.Object obtenerTiposServicio(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.TipoServicio&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>78</length>
+  <highlighted_element>// Si no hay registros Laravel responde 404 con un objeto (no una lista vacía)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoServicioApi.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoServicioApi java.lang.Object registrarTipoServicio(com.example.sicac.data.remote.models.TipoServicio tipo, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoServicioResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>22</length>
+  <highlighted_element>@POST(&quot;tipo_servicio&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoServicioApi.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoServicioApi java.lang.Object actualizarTipoServicio(int id, com.example.sicac.data.remote.models.TipoServicio tipo, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoServicioResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>26</length>
+  <highlighted_element>@PUT(&quot;tipo_servicio/{id}&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/UsuarioApi.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.UsuarioApi java.lang.Object obtenerUsuario(kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;java.util.List&lt;com.example.sicac.data.remote.models.Usuario&gt;&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>120</length>
+  <highlighted_element>//Le indica a Retrofit que haga una petición GET acompañado de la direccion, osea https://../api/usu...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/UsuarioApi.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.UsuarioApi java.lang.Object crearUsuario(com.example.sicac.data.remote.models.Usuario usuario, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.UsuarioCreateResponse&gt;&gt; $completion)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>16</length>
+  <highlighted_element>@POST(&quot;usuario&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>23</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDiagnosticoItem TipoDiagnosticoItem(int id, java.lang.String nombre_diagnostico, java.lang.String descripcion)" />
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>31</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MedicamentoItem MedicamentoItem(int id, java.lang.String nombre_medicamento, java.lang.Integer id_tipo_medicamento)" />
+  <language>kotlin</language>
+  <offset>26</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>39</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoMedicamentoItem TipoMedicamentoItem(int id, java.lang.String categoria_medicamento)" />
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>46</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteIdRef PacienteIdRef(int id)" />
+  <language>kotlin</language>
+  <offset>24</offset>
+  <length>13</length>
+  <highlighted_element>(val id: Int)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>47</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoCitaRef TipoCitaRef(int id, java.lang.String nombre_cita, java.lang.String tipo_cita)" />
+  <language>kotlin</language>
+  <offset>22</offset>
+  <length>77</length>
+  <highlighted_element>(val id: Int, val nombre_cita: String? = null, val tipo_cita: String? = null)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>49</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <language>kotlin</language>
+  <offset>25</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>89</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.HistorialMedicoItem HistorialMedicoItem(int id, java.lang.Integer id_paciente, java.lang.String antecedentes_medicos)" />
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>95</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.DiagnosticoPacienteItem DiagnosticoPacienteItem(int id, java.lang.String motivo, java.lang.String observaciones, java.lang.String tratamiento_sugerido, java.lang.String fecha_registro)" />
+  <language>kotlin</language>
+  <offset>34</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/LoginRequest.kt</file>
+  <line>3</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.LoginRequest LoginRequest(java.lang.String email, java.lang.String password)" />
+  <language>kotlin</language>
+  <offset>23</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDentalResponse MapaDentalResponse(java.lang.String message, com.example.sicac.data.remote.models.MapaDental mapa_dental, java.lang.Integer status)" />
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MedicoUpdateResponse MedicoUpdateResponse(java.lang.String message, com.example.sicac.data.remote.models.Medico medico, int status)" />
+  <language>kotlin</language>
+  <offset>31</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>24</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MedicoCreateResponse MedicoCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.Medico medico, int status)" />
+  <language>kotlin</language>
+  <offset>31</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>23</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteUpdateResponse PacienteUpdateResponse(java.lang.String message, com.example.sicac.data.remote.models.Paciente paciente, int status)" />
+  <language>kotlin</language>
+  <offset>33</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>29</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteCreateResponse PacienteCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.Paciente paciente, int status)" />
+  <language>kotlin</language>
+  <offset>33</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDentalResponse PiezaDentalResponse(java.lang.String message, com.example.sicac.data.remote.models.PiezaDental pieza_dental, java.lang.Integer status)" />
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>20</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezasPorMapaResponse PiezasPorMapaResponse(java.util.List&lt;com.example.sicac.data.remote.models.PiezaDental&gt; piezas_dentales, java.lang.Integer status)" />
+  <language>kotlin</language>
+  <offset>32</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Rol.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUpdateResponse RolUpdateResponse(java.lang.String message, com.example.sicac.data.remote.models.Rol rol, int status)" />
+  <language>kotlin</language>
+  <offset>28</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Rol.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolCreateResponse RolCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.Rol rol, int status)" />
+  <language>kotlin</language>
+  <offset>28</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Rol.kt</file>
+  <line>20</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolDeleteResponse RolDeleteResponse(java.lang.String message, com.example.sicac.data.remote.models.Rol rol, int status)" />
+  <language>kotlin</language>
+  <offset>28</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuarioCreateResponse RolUsuarioCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.RolUsuario rolUsuario, int status)" />
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuarioDeleteResponse RolUsuarioDeleteResponse(java.lang.String message, com.example.sicac.data.remote.models.RolUsuario rolUsuario, int status)" />
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>16</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.ServicioResponse ServicioResponse(java.lang.String message, com.example.sicac.data.remote.models.Servicio servicio, java.lang.Integer status)" />
+  <language>kotlin</language>
+  <offset>27</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocUpdateResponse TipoDocUpdateResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <language>kotlin</language>
+  <offset>32</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>19</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocCreateResponse TipoDocCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <language>kotlin</language>
+  <offset>32</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>25</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocDeleteResponse TipoDocDeleteResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <language>kotlin</language>
+  <offset>32</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoServicio.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoServicioResponse TipoServicioResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoServicio tipo_servicio, java.lang.Integer status)" />
+  <language>kotlin</language>
+  <offset>31</offset>
+  <length>1</length>
+  <highlighted_element>(</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Constructor is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>35</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.login.ActivityLogin viewModel$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>52</length>
+  <highlighted_element>private val viewModel: AuthViewModel by viewModels {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityRecuperarContrasena.kt</file>
+  <line>28</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.login.ActivityRecuperarContrasena passwordApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>46</length>
+  <highlighted_element>private val passwordApi: PasswordApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/AgendarCita.kt</file>
+  <line>39</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.AgendarCita citaApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val citaApi: CitaApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/AgendarCita.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.AgendarCita medicoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>42</length>
+  <highlighted_element>private val medicoApi: MedicoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/ConsultarAgenda.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.ConsultarAgenda citaApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val citaApi: CitaApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/ConsultarAgenda.kt</file>
+  <line>45</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.ConsultarAgenda medicoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>42</length>
+  <highlighted_element>private val medicoApi: MedicoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/ConsultarAgenda.kt</file>
+  <line>48</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.ConsultarAgenda pacienteApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>46</length>
+  <highlighted_element>private val pacienteApi: PacienteApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarMapasDentales.kt</file>
+  <line>32</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarMapasDentales apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>47</length>
+  <highlighted_element>private val apiService: MapaDentalApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarMedicos.kt</file>
+  <line>36</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarMedicos apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>43</length>
+  <highlighted_element>private val apiService: MedicoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt</file>
+  <line>30</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarOdontograma apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>48</length>
+  <highlighted_element>private val apiService: PiezaDentalApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPacientes.kt</file>
+  <line>35</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPacientes apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>45</length>
+  <highlighted_element>private val apiService: PacienteApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilMedico.kt</file>
+  <line>26</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilMedico apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>35</length>
+  <highlighted_element>//Conecta con los métodos de la API</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilMedico.kt</file>
+  <line>34</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilMedico scrollPerfilMedico" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>57</length>
+  <highlighted_element>private lateinit var scrollPerfilMedico: NestedScrollView</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilMedico.kt</file>
+  <line>35</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilMedico cardFormularioPerfilM" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>60</length>
+  <highlighted_element>private lateinit var cardFormularioPerfilM: MaterialCardView</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilMedico.kt</file>
+  <line>51</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilMedico etBusqueda" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>50</length>
+  <highlighted_element>private lateinit var etBusqueda: TextInputEditText</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilPaciente.kt</file>
+  <line>28</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilPaciente apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>35</length>
+  <highlighted_element>//Conecta con los métodos de la API</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilPaciente.kt</file>
+  <line>36</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilPaciente scrollPerfilPaciente" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>59</length>
+  <highlighted_element>private lateinit var scrollPerfilPaciente: NestedScrollView</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilPaciente.kt</file>
+  <line>37</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilPaciente cardFormularioPerfilP" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>60</length>
+  <highlighted_element>private lateinit var cardFormularioPerfilP: MaterialCardView</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarPerfilPaciente.kt</file>
+  <line>58</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarPerfilPaciente etBusqueda" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>50</length>
+  <highlighted_element>private lateinit var etBusqueda: TextInputEditText</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarRolUsuario.kt</file>
+  <line>25</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarRolUsuario apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>47</length>
+  <highlighted_element>private val apiService: RolUsuarioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarRoles.kt</file>
+  <line>30</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarRoles apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>40</length>
+  <highlighted_element>private val apiService: RolApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarServicios.kt</file>
+  <line>38</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarServicios servicioApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>46</length>
+  <highlighted_element>private val servicioApi: ServicioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarServicios.kt</file>
+  <line>41</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarServicios tipoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>46</length>
+  <highlighted_element>private val tipoApi: TipoServicioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarTipoDocumento.kt</file>
+  <line>30</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarTipoDocumento apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>50</length>
+  <highlighted_element>private val apiService: TipoDocumentoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarTipoServicio.kt</file>
+  <line>30</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.GestionarTipoServicio apiService$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>49</length>
+  <highlighted_element>private val apiService: TipoServicioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/MisCitas.kt</file>
+  <line>27</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.MisCitas citaApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val citaApi: CitaApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/MisPagos.kt</file>
+  <line>23</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.MisPagos citaApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val citaApi: CitaApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/MisPagos.kt</file>
+  <line>26</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.MisPagos pagoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val pagoApi: PagoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/NuevoUsuario.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.NuevoUsuario usuarioApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>44</length>
+  <highlighted_element>private val usuarioApi: UsuarioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RealizarPago.kt</file>
+  <line>33</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RealizarPago citaApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val citaApi: CitaApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RealizarPago.kt</file>
+  <line>36</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RealizarPago pagoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>38</length>
+  <highlighted_element>private val pagoApi: PagoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarMedico.kt</file>
+  <line>28</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarMedico usuarioApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>44</length>
+  <highlighted_element>private val usuarioApi: UsuarioApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarMedico.kt</file>
+  <line>31</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarMedico medicoApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>42</length>
+  <highlighted_element>private val medicoApi: MedicoApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarPaciente.kt</file>
+  <line>30</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarPaciente pacienteApi$delegate" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>46</length>
+  <highlighted_element>private val pacienteApi: PacienteApi by lazy {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never assigned.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarPaciente.kt</file>
+  <line>45</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarPaciente tilPassword" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>49</length>
+  <highlighted_element>private lateinit var tilPassword: TextInputLayout</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is assigned but never accessed.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarPaciente.kt</file>
+  <line>60</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarPaciente opcionesEstado" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>57</length>
+  <highlighted_element>private val opcionesEstado = listOf(&quot;Activo&quot;, &quot;Inactivo&quot;)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Field is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/viewmodel/AuthViewModel.kt</file>
+  <line>31</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.viewmodel</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.viewmodel.AuthViewModel void login(java.lang.String email, java.lang.String password)" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>44</length>
+  <highlighted_element>fun login(email: String, password: String) {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/viewmodel/AuthViewModel.kt</file>
+  <line>75</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.viewmodel</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.viewmodel.AuthViewModel void resetState()" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>109</length>
+  <highlighted_element>//Esto es para limpiar el estado cuando se cierra un modal o se cancela la selección en la opcion de...</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>&lt;ul&gt;&lt;li&gt;Method owner class is never instantiated OR&lt;/li&gt;&lt;li&gt;All instantiations are not reachable from the entry points.&lt;/li&gt;&lt;/ul&gt;</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/viewmodel/AuthViewModelFactory.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.viewmodel</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.viewmodel.AuthViewModelFactory AuthViewModelFactory(android.content.Context context)" />
+  <language>kotlin</language>
+  <offset>26</offset>
+  <length>30</length>
+  <highlighted_element>(private val context: Context)</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>All constructor usages are not reachable from the entry points.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/LoginDataSource.kt</file>
+  <line>17</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.data.LoginDataSource" />
+  <language>kotlin</language>
+  <offset>0</offset>
+  <length>23</length>
+  <highlighted_element>class LoginDataSource {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class has one instantiation, but the instantiation is not reachable from the entry points.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>99</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.data.remote.models.PagoNuevo.Companion" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>18</length>
+  <highlighted_element>companion object {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is never used.</description>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/AgendarCita.kt</file>
+  <line>57</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.ui.AgendarCita.Companion" />
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>18</length>
+  <highlighted_element>companion object {</highlighted_element>
+  <problem_class id="unused" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">unused declaration</problem_class>
+  <hints>
+    <hint value="comment" />
+    <hint value="delete" />
+  </hints>
+  <description>Class is never used.</description>
+</problem>
+</problems>

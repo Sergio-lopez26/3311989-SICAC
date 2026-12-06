@@ -1,0 +1,68 @@
+<problems>
+<problem>
+  <file>sicac.app.androidTest</file>
+  <module>sicac.app.androidTest</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.androidTest" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.squareup.okhttp3:okhttp:4.12.0 is vulnerable &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-129482?utm_source=Jetbrains&quot;&gt;CVE-2026-129482&lt;/a&gt; 4.8 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.squareup.okhttp3:okhttp:4.12.0" vulnerabilityIds="f4940624-fb2e-4be4-a636-15fee6a57202" />
+</problem>
+<problem>
+  <file>sicac.app.androidTest</file>
+  <module>sicac.app.androidTest</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.androidTest" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.google.code.gson:gson:2.8.5 is vulnerable , safe version 2.8.9&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2022-25647?utm_source=JetBrains&quot;&gt;CVE-2022-25647&lt;/a&gt; 7.7 Deserialization of Untrusted Data &lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/WS-2021-0419?utm_source=Jetbrains&quot;&gt;WS-2021-0419&lt;/a&gt; 7.7 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.google.code.gson:gson:2.8.5" vulnerabilityIds="2d5a17ae-3ed0-4d9c-8406-39b064626080,f40dc065-0758-4e4d-b16e-37033a4a6767" />
+</problem>
+<problem>
+  <file>sicac.app.main</file>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.main" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.squareup.okhttp3:okhttp:4.12.0 is vulnerable &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-129482?utm_source=Jetbrains&quot;&gt;CVE-2026-129482&lt;/a&gt; 4.8 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.squareup.okhttp3:okhttp:4.12.0" vulnerabilityIds="f4940624-fb2e-4be4-a636-15fee6a57202" />
+</problem>
+<problem>
+  <file>sicac.app.main</file>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.main" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.google.code.gson:gson:2.8.5 is vulnerable , safe version 2.8.9&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2022-25647?utm_source=JetBrains&quot;&gt;CVE-2022-25647&lt;/a&gt; 7.7 Deserialization of Untrusted Data &lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/WS-2021-0419?utm_source=Jetbrains&quot;&gt;WS-2021-0419&lt;/a&gt; 7.7 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.google.code.gson:gson:2.8.5" vulnerabilityIds="2d5a17ae-3ed0-4d9c-8406-39b064626080,f40dc065-0758-4e4d-b16e-37033a4a6767" />
+</problem>
+<problem>
+  <file>sicac.app.unitTest</file>
+  <module>sicac.app.unitTest</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.unitTest" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.squareup.okhttp3:okhttp:4.12.0 is vulnerable &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2026-129482?utm_source=Jetbrains&quot;&gt;CVE-2026-129482&lt;/a&gt; 4.8 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.squareup.okhttp3:okhttp:4.12.0" vulnerabilityIds="f4940624-fb2e-4be4-a636-15fee6a57202" />
+</problem>
+<problem>
+  <file>sicac.app.unitTest</file>
+  <module>sicac.app.unitTest</module>
+  <entry_point TYPE="module" FQNAME="sicac.app.unitTest" />
+  <problem_class id="VulnerableLibrariesGlobal" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Vulnerable imported dependency</problem_class>
+  <hints />
+  <description>&lt;html&gt;&lt;body&gt; Dependency maven:com.google.code.gson:gson:2.8.5 is vulnerable , safe version 2.8.9&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/CVE-2022-25647?utm_source=JetBrains&quot;&gt;CVE-2022-25647&lt;/a&gt; 7.7 Deserialization of Untrusted Data &lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.mend.io/vulnerability-database/WS-2021-0419?utm_source=Jetbrains&quot;&gt;WS-2021-0419&lt;/a&gt; 7.7 Insufficient Information &lt;/li&gt;&lt;/ul&gt; Results powered by &lt;a href=&quot;https://www.mend.io/jetbrains-lp/?utm_source=JetBrains&quot;&gt;Mend.io&lt;/a&gt;&lt;/body&gt; &lt;/html&gt;</description>
+  <highlighted_element />
+  <language />
+  <fingerprint sourcePackage="maven:com.google.code.gson:gson:2.8.5" vulnerabilityIds="2d5a17ae-3ed0-4d9c-8406-39b064626080,f40dc065-0758-4e4d-b16e-37033a4a6767" />
+</problem>
+</problems>

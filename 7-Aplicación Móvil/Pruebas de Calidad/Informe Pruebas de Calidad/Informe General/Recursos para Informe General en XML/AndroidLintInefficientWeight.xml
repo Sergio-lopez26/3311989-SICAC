@@ -1,0 +1,15 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestor_roles.xml</file>
+  <line>24</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestor_roles.xml" />
+  <problem_class id="AndroidLintInefficientWeight" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Inefficient layout weight</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use a &lt;code&gt;layout_height&lt;/code&gt; of &lt;code&gt;0dp&lt;/code&gt; instead of &lt;code&gt;wrap_content&lt;/code&gt; for better performance&lt;/html&gt;</description>
+  <highlighted_element>android:layout_height=&quot;wrap_content&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>16</offset>
+  <length>36</length>
+</problem>
+</problems>

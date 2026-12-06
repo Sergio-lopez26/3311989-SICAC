@@ -1,0 +1,1380 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_medico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_medico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_inicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_inicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_fin&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_fin</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaNueva CitaNueva(int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>26</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoCita TipoCita(int id, java.lang.String tipo_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>34</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>35</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_medico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_medico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>36</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>37</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>38</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_inicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_inicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>39</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_fin&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_fin</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>40</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>41</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;medico_nombre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>medico_nombre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaPaciente CitaPaciente(int id, int id_paciente, int id_medico, int id_tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita, java.lang.String medico_nombre, com.example.sicac.data.remote.models.TipoCita tipo_cita, com.example.sicac.data.remote.models.PagoCita pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>74</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MetodoPago MetodoPago(int id, java.lang.String nombre_metodo)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_metodo&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_metodo</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>82</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>83</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_metodo_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_metodo_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>84</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>85</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;monto_pagado&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>monto_pagado</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>86</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>87</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoCita PagoCita(int id, int id_cita, int id_metodo_pago, int numero_pago, java.lang.Double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>92</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>93</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_metodo_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_metodo_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>94</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>95</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;monto_pagado&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>monto_pagado</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>96</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/CitaModels.kt</file>
+  <line>97</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PagoNuevo PagoNuevo(int id_cita, int id_metodo_pago, int numero_pago, double monto_pagado, java.lang.String estado_pago, java.lang.String fecha_pago)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_pago&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_pago</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;primer_nombre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>primer_nombre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;segundo_nombre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>segundo_nombre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;primer_apellido&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>primer_apellido</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;segundo_apellido&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>segundo_apellido</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PacienteItem PacienteItem(int id, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_documento, java.lang.String tipo_sangre)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_sangre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_sangre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>25</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDiagnosticoItem TipoDiagnosticoItem(int id, java.lang.String nombre_diagnostico, java.lang.String descripcion)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_diagnostico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_diagnostico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>18</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>33</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MedicamentoItem MedicamentoItem(int id, java.lang.String nombre_medicamento, java.lang.Integer id_tipo_medicamento)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_medicamento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_medicamento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>18</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>34</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MedicamentoItem MedicamentoItem(int id, java.lang.String nombre_medicamento, java.lang.Integer id_tipo_medicamento)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_medicamento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_medicamento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>41</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoMedicamentoItem TipoMedicamentoItem(int id, java.lang.String categoria_medicamento)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;categoria_medicamento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>categoria_medicamento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>21</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>47</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoCitaRef TipoCitaRef(int id, java.lang.String nombre_cita, java.lang.String tipo_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>40</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>47</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoCitaRef TipoCitaRef(int id, java.lang.String nombre_cita, java.lang.String tipo_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>73</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>52</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>54</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_medico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_medico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>55</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>56</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>57</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>58</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_inicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_inicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>59</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;hora_fin&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>hora_fin</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>61</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.CitaMedicoItem CitaMedicoItem(int id, int id_paciente, com.example.sicac.data.remote.models.PacienteIdRef paciente, int id_medico, int id_tipo_cita, java.lang.Object tipo_cita, java.lang.String fecha_cita, java.lang.String hora_inicio, java.lang.String hora_fin, java.lang.String estado_cita)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_cita&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_cita</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>91</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.HistorialMedicoItem HistorialMedicoItem(int id, java.lang.Integer id_paciente, java.lang.String antecedentes_medicos)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>92</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.HistorialMedicoItem HistorialMedicoItem(int id, java.lang.Integer id_paciente, java.lang.String antecedentes_medicos)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;antecedentes_medicos&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>antecedentes_medicos</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>99</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.DiagnosticoPacienteItem DiagnosticoPacienteItem(int id, java.lang.String motivo, java.lang.String observaciones, java.lang.String tratamiento_sugerido, java.lang.String fecha_registro)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tratamiento_sugerido&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tratamiento_sugerido</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>100</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.DiagnosticoPacienteItem DiagnosticoPacienteItem(int id, java.lang.String motivo, java.lang.String observaciones, java.lang.String tratamiento_sugerido, java.lang.String fecha_registro)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_registro&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_registro</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/LoginResponse.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.UsuarioData UsuarioData(int id, java.lang.String email, java.lang.String rol, java.lang.String nombre_completo)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_completo&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_completo</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/LoginResponse.kt</file>
+  <line>25</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.UsuarioMultiRolData UsuarioMultiRolData(int id, java.lang.String email, java.lang.String nombre_completo, java.util.List&lt;java.lang.String&gt; roles)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_completo&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_completo</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDental MapaDental(int id, int id_historial_medico, java.lang.String nombre_estandar, java.lang.String observacion_inicial, java.lang.String fecha_registro, java.lang.String estado_mapa_dental)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_historial_medico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_historial_medico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDental MapaDental(int id, int id_historial_medico, java.lang.String nombre_estandar, java.lang.String observacion_inicial, java.lang.String fecha_registro, java.lang.String estado_mapa_dental)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_estandar&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_estandar</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDental MapaDental(int id, int id_historial_medico, java.lang.String nombre_estandar, java.lang.String observacion_inicial, java.lang.String fecha_registro, java.lang.String estado_mapa_dental)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;observacion_inicial&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>observacion_inicial</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDental MapaDental(int id, int id_historial_medico, java.lang.String nombre_estandar, java.lang.String observacion_inicial, java.lang.String fecha_registro, java.lang.String estado_mapa_dental)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_registro&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_registro</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDental MapaDental(int id, int id_historial_medico, java.lang.String nombre_estandar, java.lang.String observacion_inicial, java.lang.String fecha_registro, java.lang.String estado_mapa_dental)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_mapa_dental&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_mapa_dental</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>18</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/MapaDental.kt</file>
+  <line>16</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.MapaDentalResponse MapaDentalResponse(java.lang.String message, com.example.sicac.data.remote.models.MapaDental mapa_dental, java.lang.Integer status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;mapa_dental&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>mapa_dental</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_usuario&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_usuario</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>17</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;matricula_profesional&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>matricula_profesional</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>21</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_celular&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_celular</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_registro&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_registro</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Medico.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Medico Medico(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String nombres, java.lang.String apellidos, java.lang.String matricula_profesional, java.lang.String numero_celular, java.lang.String fecha_registro, java.lang.String estado_medico)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_medico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_medico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_usuario&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_usuario</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>17</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_nacimiento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_nacimiento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;primer_nombre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>primer_nombre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;segundo_nombre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>segundo_nombre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>13</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;primer_apellido&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>primer_apellido</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>14</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;segundo_apellido&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>segundo_apellido</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;numero_celular&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>numero_celular</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>16</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_sangre&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_sangre</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_acudiente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_acudiente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>19</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;documento_acudiente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>documento_acudiente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Paciente.kt</file>
+  <line>20</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Paciente Paciente(java.lang.Integer id, java.lang.Integer id_usuario, int id_tipo_documento, java.lang.String numero_documento, java.lang.String email, java.lang.String password, java.lang.String fecha_nacimiento, java.lang.String primer_nombre, java.lang.String segundo_nombre, java.lang.String primer_apellido, java.lang.String segundo_apellido, java.lang.String numero_celular, java.lang.String tipo_sangre, java.lang.String genero, java.lang.String nombre_acudiente, java.lang.String documento_acudiente, java.lang.String estado_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDental PiezaDental(int id, int id_mapa, java.lang.String nomenclatura_fdi, int cuadrante, int posicion, java.lang.String estado_inicial, java.lang.String estado_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_mapa&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_mapa</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDental PiezaDental(int id, int id_mapa, java.lang.String nomenclatura_fdi, int cuadrante, int posicion, java.lang.String estado_inicial, java.lang.String estado_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nomenclatura_fdi&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nomenclatura_fdi</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDental PiezaDental(int id, int id_mapa, java.lang.String nomenclatura_fdi, int cuadrante, int posicion, java.lang.String estado_inicial, java.lang.String estado_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_inicial&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_inicial</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDental PiezaDental(int id, int id_mapa, java.lang.String nomenclatura_fdi, int cuadrante, int posicion, java.lang.String estado_inicial, java.lang.String estado_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;estado_actual&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>estado_actual</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezaDentalResponse PiezaDentalResponse(java.lang.String message, com.example.sicac.data.remote.models.PiezaDental pieza_dental, java.lang.Integer status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;pieza_dental&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>pieza_dental</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/PiezaDental.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.PiezasPorMapaResponse PiezasPorMapaResponse(java.util.List&lt;com.example.sicac.data.remote.models.PiezaDental&gt; piezas_dentales, java.lang.Integer status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;piezas_dentales&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>piezas_dentales</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>4</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuario RolUsuario(int id_rol, int id_usuario, java.lang.String email, java.lang.String rol_asignado, java.lang.String nombre_completo, java.lang.String tipo_perfil)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_rol&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_rol</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuario RolUsuario(int id_rol, int id_usuario, java.lang.String email, java.lang.String rol_asignado, java.lang.String nombre_completo, java.lang.String tipo_perfil)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_usuario&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_usuario</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuario RolUsuario(int id_rol, int id_usuario, java.lang.String email, java.lang.String rol_asignado, java.lang.String nombre_completo, java.lang.String tipo_perfil)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;rol_asignado&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>rol_asignado</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuario RolUsuario(int id_rol, int id_usuario, java.lang.String email, java.lang.String rol_asignado, java.lang.String nombre_completo, java.lang.String tipo_perfil)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_completo&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_completo</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/RolUsuario.kt</file>
+  <line>9</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.RolUsuario RolUsuario(int id_rol, int id_usuario, java.lang.String email, java.lang.String rol_asignado, java.lang.String nombre_completo, java.lang.String tipo_perfil)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_perfil&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_perfil</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_tipo_servicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_tipo_servicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;id_diagnostico&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>id_diagnostico</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>8</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_servicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_servicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;precio_aplicado&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>precio_aplicado</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>11</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;fecha_servicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>fecha_servicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Servicio.kt</file>
+  <line>12</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.Servicio Servicio(int id, int id_tipo_servicio, int id_diagnostico, java.lang.String nombre_servicio, java.lang.String procedimiento, java.lang.Double precio_aplicado, java.lang.String fecha_servicio, java.lang.String nombre_paciente)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_paciente&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_paciente</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>15</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>6</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocumento TipoDocumento(java.lang.Integer id, java.lang.String sigla, java.lang.String nombre_documento)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;nombre_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>nombre_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>16</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocUpdateResponse TipoDocUpdateResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>21</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocCreateResponse TipoDocCreateResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoDocumento.kt</file>
+  <line>27</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoDocDeleteResponse TipoDocDeleteResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, int status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoServicio.kt</file>
+  <line>5</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoServicio TipoServicio(int id, java.lang.String tipo_servicio, java.lang.String descripcion, double precio_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_servicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_servicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoServicio.kt</file>
+  <line>7</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoServicio TipoServicio(int id, java.lang.String tipo_servicio, java.lang.String descripcion, double precio_actual)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;precio_actual&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>precio_actual</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/TipoServicio.kt</file>
+  <line>15</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.models.TipoServicioResponse TipoServicioResponse(java.lang.String message, com.example.sicac.data.remote.models.TipoServicio tipo_servicio, java.lang.Integer status)" />
+  <problem_class id="PropertyName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Property naming convention</problem_class>
+  <description>Property name &lt;code&gt;tipo_servicio&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_servicio</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>13</length>
+</problem>
+</problems>

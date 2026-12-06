@@ -1,0 +1,716 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/local/TokenManager.kt</file>
+  <line>10</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.local</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/local/TokenManager.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>prefs.edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/local/TokenManager.kt</file>
+  <line>18</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.local</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/local/TokenManager.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>prefs.edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>172</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>getSharedPreferences(&quot;usuario_sesion&quot;, Context.MODE_PRIVATE).edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>16</offset>
+  <length>67</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>191</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(colorHex)</highlighted_element>
+  <language>kotlin</language>
+  <offset>60</offset>
+  <length>26</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>191</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(colorHex)</highlighted_element>
+  <language>kotlin</language>
+  <offset>60</offset>
+  <length>26</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>256</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>getSharedPreferences(&quot;usuario_sesion&quot;, Context.MODE_PRIVATE).edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>67</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuAdmin.kt</file>
+  <line>231</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuAdmin.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>getSharedPreferences(&quot;usuario_sesion&quot;, android.content.Context.MODE_PRIVATE) .edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>96</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt</file>
+  <line>127</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension property &lt;code&gt;View.isGone&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>subMenu.visibility == View.GONE</highlighted_element>
+  <language>kotlin</language>
+  <offset>33</offset>
+  <length>31</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt</file>
+  <line>127</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension property &lt;code&gt;View.isGone&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>subMenu.visibility == View.GONE</highlighted_element>
+  <language>kotlin</language>
+  <offset>33</offset>
+  <length>31</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt</file>
+  <line>132</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>getSharedPreferences(&quot;usuario_sesion&quot;, android.content.Context.MODE_PRIVATE) .edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>96</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuPaciente.kt</file>
+  <line>185</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuPaciente.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>getSharedPreferences(&quot;usuario_sesion&quot;, android.content.Context.MODE_PRIVATE) .edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>96</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/ConsultarAgenda.kt</file>
+  <line>100</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/ConsultarAgenda.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>prefs.edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>263</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#0D6EFD&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>270</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>279</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#6C757D&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>280</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#F8F9FA&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>291</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#F8F9FA&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>301</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#0D6EFD&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>305</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>312</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#F8F9FA&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>318</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#0D6EFD&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt</file>
+  <line>322</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarAntecedentes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#6C757D&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt</file>
+  <line>162</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(color)</highlighted_element>
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt</file>
+  <line>192</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(estados[estado] ?: &quot;#FFFFFF&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>15</offset>
+  <length>46</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt</file>
+  <line>200</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#103e6e&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>67</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt</file>
+  <line>200</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarOdontograma.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#103e6e&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>67</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#198754&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>50</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#DC3545&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>83</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt</file>
+  <line>43</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#198754&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>45</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt</file>
+  <line>43</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#DC3545&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>78</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt</file>
+  <line>54</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#198754&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>47</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt</file>
+  <line>54</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#DC3545&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>80</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt</file>
+  <line>68</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>50</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt</file>
+  <line>68</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#ADB5BD&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>83</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt</file>
+  <line>130</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(colorHex)</highlighted_element>
+  <language>kotlin</language>
+  <offset>21</offset>
+  <length>26</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarMedico.kt</file>
+  <line>163</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarMedico.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension property &lt;code&gt;View.isVisible&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>cardFormularioRM.visibility == View.VISIBLE</highlighted_element>
+  <language>kotlin</language>
+  <offset>53</offset>
+  <length>43</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/SesionPaciente.kt</file>
+  <line>23</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/SesionPaciente.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;SharedPreferences.edit&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>prefs.edit()</highlighted_element>
+  <language>kotlin</language>
+  <offset>4</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>40</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#FFFFFF&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>31</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>63</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#103E6E&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>21</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>70</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#6C757D&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>25</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>81</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(texto)</highlighted_element>
+  <language>kotlin</language>
+  <offset>25</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>82</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(fondo)</highlighted_element>
+  <language>kotlin</language>
+  <offset>31</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt</file>
+  <line>95</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/TarjetasUi.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>25</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>336</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#F8F9FA&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>39</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>360</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#103E6E&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>367</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#6C757D&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>378</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#055160&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>379</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#CFF4FC&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>35</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>392</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>402</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#212529&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt</file>
+  <line>412</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/VerHistorial.kt" />
+  <problem_class id="AndroidLintUseKtx" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Use KTX extension function</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use the KTX extension function &lt;code&gt;String.toColorInt&lt;/code&gt; instead?&lt;/html&gt;</description>
+  <highlighted_element>Color.parseColor(&quot;#6C757D&quot;)</highlighted_element>
+  <language>kotlin</language>
+  <offset>29</offset>
+  <length>27</length>
+</problem>
+</problems>

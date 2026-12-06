@@ -1,0 +1,41 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/login.xml</file>
+  <line>28</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/login.xml" />
+  <problem_class id="AndroidLintSpUsage" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Using dp instead of sp for text sizes</problem_class>
+  <hints />
+  <description>&lt;html&gt;Should use &quot;&lt;code&gt;sp&lt;/code&gt;&quot; instead of &quot;&lt;code&gt;dp&lt;/code&gt;&quot; for text sizes&lt;/html&gt;</description>
+  <highlighted_element>android:textSize=&quot;24dp&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>28</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintSpUsage" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Using dp instead of sp for text sizes</problem_class>
+  <hints />
+  <description>&lt;html&gt;Should use &quot;&lt;code&gt;sp&lt;/code&gt;&quot; instead of &quot;&lt;code&gt;dp&lt;/code&gt;&quot; for text sizes&lt;/html&gt;</description>
+  <highlighted_element>android:textSize=&quot;24dp&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>39</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintSpUsage" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Using dp instead of sp for text sizes</problem_class>
+  <hints />
+  <description>&lt;html&gt;Should use &quot;&lt;code&gt;sp&lt;/code&gt;&quot; instead of &quot;&lt;code&gt;dp&lt;/code&gt;&quot; for text sizes&lt;/html&gt;</description>
+  <highlighted_element>android:textSize=&quot;16dp&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>12</offset>
+  <length>23</length>
+</problem>
+</problems>

@@ -1,0 +1,470 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>309</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>321</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>25</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml</file>
+  <line>152</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml</file>
+  <line>163</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_mapas_dentales.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml</file>
+  <line>269</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml</file>
+  <line>280</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml</file>
+  <line>230</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml</file>
+  <line>241</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_odontograma.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml</file>
+  <line>359</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml</file>
+  <line>370</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml</file>
+  <line>297</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml</file>
+  <line>308</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml</file>
+  <line>408</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml</file>
+  <line>419</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>104</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>115</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>126</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>199</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml</file>
+  <line>210</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_roles.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml</file>
+  <line>191</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml</file>
+  <line>202</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_servicios.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>125</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>136</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>147</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>240</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml</file>
+  <line>251</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_documento.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml</file>
+  <line>137</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml</file>
+  <line>148</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_t_servicio.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>111</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml</file>
+  <line>122</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml</file>
+  <line>57</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml</file>
+  <line>68</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/nuevo_usuario_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml</file>
+  <line>276</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml</file>
+  <line>287</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_medico.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml</file>
+  <line>374</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml</file>
+  <line>385</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/registrar_paciente.xml" />
+  <problem_class id="AndroidLintButtonStyle" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Button should be borderless</problem_class>
+  <hints />
+  <description>&lt;html&gt;Buttons in button bars should be borderless; use &lt;code&gt;style=&quot;?android:attr/buttonBarButtonStyle&quot;&lt;/code&gt; (and &lt;code&gt;?android:attr/buttonBarStyle&lt;/code&gt; on the parent)&lt;/html&gt;</description>
+  <highlighted_element>Button</highlighted_element>
+  <language>XML</language>
+  <offset>21</offset>
+  <length>6</length>
+</problem>
+</problems>

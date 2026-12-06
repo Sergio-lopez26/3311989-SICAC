@@ -1,0 +1,223 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>70</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_compass&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>57</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>82</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_myplaces&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>58</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>113</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_add&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>53</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>151</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_lock_idle_lock&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>59</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>196</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_agenda&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>56</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml</file>
+  <line>241</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_admin.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_today&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>55</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>70</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_compass&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>57</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>82</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_myplaces&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>58</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>113</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_view&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>54</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>143</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_sort_by_size&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>62</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>173</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_info_details&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>62</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml</file>
+  <line>211</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_medico.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_agenda&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>56</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>68</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_compass&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>57</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>80</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_myplaces&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>58</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>111</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_recent_history&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>64</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>142</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_today&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>55</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml</file>
+  <line>181</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/activity_menu_paciente.xml" />
+  <problem_class id="AndroidLintUseCompatTextViewDrawableXml" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Compat compound drawable attributes should be used on TextView</problem_class>
+  <hints />
+  <description>&lt;html&gt;Use &lt;code&gt;app:drawableStartCompat&lt;/code&gt; instead of &lt;code&gt;android:drawableStart&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>android:drawableStart=&quot;@android:drawable/ic_menu_manage&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>20</offset>
+  <length>56</length>
+</problem>
+</problems>
