@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#d9ecff"
+            android:fillViewport="true">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+        <ImageView
+                android:id="@+id/imgLogoRecuperar"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="24dp"
+                android:contentDescription="Logo de Sicac"
+                android:src="@drawable/logo" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="12dp"
+                android:text="Recuperar Contraseña"
+                android:textColor="#103e6e"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        <TextView
+                android:id="@+id/tvInstruccionRecuperar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp"
+                android:gravity="center"
+                android:text="Digite el correo con el que se registró y le enviaremos un código de verificación"
+                android:textColor="#103e6e"
+                android:textSize="16sp" />
+
+        <!-- Paso 1: solicitar el código -->
+        <LinearLayout
+                android:id="@+id/contenedorPaso1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etEmailRecuperar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/input_preingreso"
+                    android:hint="Digite el Email"
+                    android:inputType="textEmailAddress"
+                    android:minHeight="48dp"
+                    android:paddingStart="16dp"
+                    android:textColor="#000000"
+                    android:textCursorDrawable="@null" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnEnviarCodigo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/boton_azul"
+                    android:text="Enviar Código"
+                    android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Paso 2: ingresar el código y la nueva contraseña -->
+        <LinearLayout
+                android:id="@+id/contenedorPaso2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etCodigoRecuperar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/input_preingreso"
+                    android:hint="Código de 6 dígitos"
+                    android:inputType="number"
+                    android:maxLength="6"
+                    android:minHeight="48dp"
+                    android:paddingStart="16dp"
+                    android:textColor="#000000"
+                    android:textCursorDrawable="@null" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:boxBackgroundMode="none"
+                    app:endIconMode="password_toggle"
+                    app:endIconTint="#103e6e"
+                    app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etNuevaPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/input_preingreso"
+                        android:hint="Digite la nueva Contraseña"
+                        android:inputType="textPassword"
+                        android:minHeight="48dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#000000"
+                        android:textColorHint="#6C757D"
+                        android:textCursorDrawable="@null" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:boxBackgroundMode="none"
+                    app:endIconMode="password_toggle"
+                    app:endIconTint="#103e6e"
+                    app:hintEnabled="false">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etConfirmarPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/input_preingreso"
+                        android:hint="Confirme la nueva Contraseña"
+                        android:inputType="textPassword"
+                        android:minHeight="48dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#000000"
+                        android:textColorHint="#6C757D"
+                        android:textCursorDrawable="@null" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCambiarPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/boton_verde"
+                    android:text="Cambiar Contraseña"
+                    android:textColor="#FFFFFF" />
+
+            <TextView
+                    android:id="@+id/tvReenviarCodigo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="12dp"
+                    android:padding="6dp"
+                    android:text="¿No le llegó? Reenviar código"
+                    android:textColor="#0D6EFD"
+                    android:textStyle="bold" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVolverLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/boton_gris"
+                android:text="Volver al Inicio de Sesión"
+                android:textColor="#FFFFFF" />
+
+        <ProgressBar
+                android:id="@+id/progressRecuperar"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

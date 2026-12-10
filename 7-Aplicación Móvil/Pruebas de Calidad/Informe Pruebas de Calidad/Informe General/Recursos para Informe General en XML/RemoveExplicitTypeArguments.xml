@@ -1,0 +1,67 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>50</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void onCreate(android.os.Bundle savedInstanceState)" />
+  <problem_class id="RemoveExplicitTypeArguments" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unnecessary type argument</problem_class>
+  <description>Explicit type arguments can be inferred</description>
+  <highlighted_element>&lt;EditText&gt;</highlighted_element>
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>51</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void onCreate(android.os.Bundle savedInstanceState)" />
+  <problem_class id="RemoveExplicitTypeArguments" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unnecessary type argument</problem_class>
+  <description>Explicit type arguments can be inferred</description>
+  <highlighted_element>&lt;EditText&gt;</highlighted_element>
+  <language>kotlin</language>
+  <offset>33</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>52</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void onCreate(android.os.Bundle savedInstanceState)" />
+  <problem_class id="RemoveExplicitTypeArguments" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unnecessary type argument</problem_class>
+  <description>Explicit type arguments can be inferred</description>
+  <highlighted_element>&lt;Button&gt;</highlighted_element>
+  <language>kotlin</language>
+  <offset>34</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>53</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void onCreate(android.os.Bundle savedInstanceState)" />
+  <problem_class id="RemoveExplicitTypeArguments" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unnecessary type argument</problem_class>
+  <description>Explicit type arguments can be inferred</description>
+  <highlighted_element>&lt;Button&gt;</highlighted_element>
+  <language>kotlin</language>
+  <offset>37</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/login/ActivityLogin.kt</file>
+  <line>54</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.login</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.login.ActivityLogin void onCreate(android.os.Bundle savedInstanceState)" />
+  <problem_class id="RemoveExplicitTypeArguments" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unnecessary type argument</problem_class>
+  <description>Explicit type arguments can be inferred</description>
+  <highlighted_element>&lt;ProgressBar&gt;</highlighted_element>
+  <language>kotlin</language>
+  <offset>34</offset>
+  <length>13</length>
+</problem>
+</problems>

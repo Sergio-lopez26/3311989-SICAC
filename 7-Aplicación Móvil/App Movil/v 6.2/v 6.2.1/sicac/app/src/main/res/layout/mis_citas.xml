@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F4F6F9"
+            android:fillViewport="true">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Mis Citas"
+                android:textColor="#103E6E"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:text="Consulte y administre sus citas odontológicas"
+                android:textColor="#6C757D"
+                android:textSize="14sp" />
+
+        <LinearLayout
+                android:id="@+id/contenedorCargandoMisCitas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:visibility="gone">
+
+            <ProgressBar
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Cargando sus citas..."
+                    android:textColor="#6C757D"
+                    android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+                android:id="@+id/tvErrorMisCitas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="#FFF3CD"
+                android:gravity="center"
+                android:padding="14dp"
+                android:textColor="#664D03"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        <TextView
+                android:id="@+id/tvSinCitas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="Aún no tiene citas registradas. Puede agendar una desde Cita > Agendar Cita."
+                android:textColor="#6C757D"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        <LinearLayout
+                android:id="@+id/contenedorMisCitas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

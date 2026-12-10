@@ -1,0 +1,128 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt</file>
+  <line>53</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMapasDentales.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt</file>
+  <line>53</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorMedicos.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt</file>
+  <line>64</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorPacientes.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt</file>
+  <line>139</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRolUsuario.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRoles.kt</file>
+  <line>40</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorRoles.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorServicios.kt</file>
+  <line>50</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorServicios.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorTipoDoc.kt</file>
+  <line>42</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorTipoDoc.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorTiposServicio.kt</file>
+  <line>44</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorTiposServicio.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorUsuarios.kt</file>
+  <line>46</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestorUsuarios.kt" />
+  <problem_class id="AndroidLintNotifyDataSetChanged" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalidating All RecyclerView Data</problem_class>
+  <hints />
+  <description>&lt;html&gt;It will always be more efficient to use more specific change events if you can. Rely on &lt;code&gt;notifyDataSetChanged&lt;/code&gt; as a last resort.&lt;/html&gt;</description>
+  <highlighted_element>notifyDataSetChanged()</highlighted_element>
+  <language>kotlin</language>
+  <offset>8</offset>
+  <length>22</length>
+</problem>
+</problems>

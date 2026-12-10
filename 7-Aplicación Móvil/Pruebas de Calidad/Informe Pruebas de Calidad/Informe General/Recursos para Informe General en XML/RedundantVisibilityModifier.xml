@@ -1,0 +1,28 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuMedico.kt</file>
+  <line>17</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.menu.ActivityMenuMedico" />
+  <problem_class id="RedundantVisibilityModifier" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant visibility modifier</problem_class>
+  <description>Redundant 'public' modifier</description>
+  <highlighted_element>public</highlighted_element>
+  <language>kotlin</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/menu/ActivityMenuPaciente.kt</file>
+  <line>16</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.menu</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.menu.ActivityMenuPaciente" />
+  <problem_class id="RedundantVisibilityModifier" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Redundant visibility modifier</problem_class>
+  <description>Redundant 'public' modifier</description>
+  <highlighted_element>public</highlighted_element>
+  <language>kotlin</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem>
+</problems>

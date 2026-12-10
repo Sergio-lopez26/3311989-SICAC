@@ -1,0 +1,28 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml</file>
+  <line>53</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_antecedentes.xml" />
+  <problem_class id="AndroidLintLabelFor" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing accessibility label</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing accessibility label: provide either a view with an &lt;code&gt;android:labelFor&lt;/code&gt; that references this view or provide an &lt;code&gt;android:hint&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>AutoCompleteTextView</highlighted_element>
+  <language>XML</language>
+  <offset>17</offset>
+  <length>20</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml</file>
+  <line>48</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_historial.xml" />
+  <problem_class id="AndroidLintLabelFor" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing accessibility label</problem_class>
+  <hints />
+  <description>&lt;html&gt;Missing accessibility label: provide either a view with an &lt;code&gt;android:labelFor&lt;/code&gt; that references this view or provide an &lt;code&gt;android:hint&lt;/code&gt;&lt;/html&gt;</description>
+  <highlighted_element>AutoCompleteTextView</highlighted_element>
+  <language>XML</language>
+  <offset>13</offset>
+  <length>20</length>
+</problem>
+</problems>

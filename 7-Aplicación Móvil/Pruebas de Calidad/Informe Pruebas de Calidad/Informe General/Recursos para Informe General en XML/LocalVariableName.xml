@@ -1,0 +1,67 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/RolUsuarioApi.kt</file>
+  <line>17</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.RolUsuarioApi java.lang.Object crearRolUsuario(com.example.sicac.data.remote.models.RolUsuario rol_usuario, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.RolUsuarioCreateResponse&gt;&gt; $completion)" />
+  <problem_class id="LocalVariableName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Local variable naming convention</problem_class>
+  <description>Local variable name &lt;code&gt;rol_usuario&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>rol_usuario</highlighted_element>
+  <language>kotlin</language>
+  <offset>14</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>19</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object actualizarTipoDoc(int id, com.example.sicac.data.remote.models.TipoDocumento tipo_documento, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoDocUpdateResponse&gt;&gt; $completion)" />
+  <problem_class id="LocalVariableName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Local variable naming convention</problem_class>
+  <description>Local variable name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>14</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/TipoDocumentoApi.kt</file>
+  <line>24</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.data.remote.TipoDocumentoApi java.lang.Object crearTipoDoc(com.example.sicac.data.remote.models.TipoDocumento tipo_documento, kotlin.coroutines.Continuation&lt;? super retrofit2.Response&lt;com.example.sicac.data.remote.models.TipoDocCreateResponse&gt;&gt; $completion)" />
+  <problem_class id="LocalVariableName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Local variable naming convention</problem_class>
+  <description>Local variable name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>14</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarTipoDocumento.kt</file>
+  <line>150</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarTipoDocumento void eligeRegistro(com.example.sicac.data.remote.models.TipoDocumento tipo_documento)" />
+  <problem_class id="LocalVariableName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Local variable naming convention</problem_class>
+  <description>Local variable name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>30</offset>
+  <length>14</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/GestionarTipoDocumento.kt</file>
+  <line>236</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="method" FQNAME="com.example.sicac.ui.GestionarTipoDocumento void confirmarEliminar(com.example.sicac.data.remote.models.TipoDocumento tipo_documento)" />
+  <problem_class id="LocalVariableName" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Local variable naming convention</problem_class>
+  <description>Local variable name &lt;code&gt;tipo_documento&lt;/code&gt; should not contain underscores #loc</description>
+  <highlighted_element>tipo_documento</highlighted_element>
+  <language>kotlin</language>
+  <offset>34</offset>
+  <length>14</length>
+</problem>
+</problems>

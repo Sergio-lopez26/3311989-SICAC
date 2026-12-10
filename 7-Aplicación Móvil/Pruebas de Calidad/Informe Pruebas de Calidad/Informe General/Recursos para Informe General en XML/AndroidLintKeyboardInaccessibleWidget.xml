@@ -1,0 +1,54 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml</file>
+  <line>245</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_medicos.xml" />
+  <problem_class id="AndroidLintKeyboardInaccessibleWidget" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Keyboard inaccessible widget</problem_class>
+  <hints />
+  <description>&lt;html&gt;'clickable' attribute found, please also add 'focusable'&lt;/html&gt;</description>
+  <highlighted_element>android:clickable=&quot;true&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>28</offset>
+  <length>24</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml</file>
+  <line>245</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_pacientes.xml" />
+  <problem_class id="AndroidLintKeyboardInaccessibleWidget" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Keyboard inaccessible widget</problem_class>
+  <hints />
+  <description>&lt;html&gt;'clickable' attribute found, please also add 'focusable'&lt;/html&gt;</description>
+  <highlighted_element>android:clickable=&quot;true&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>28</offset>
+  <length>24</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml</file>
+  <line>264</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_medico.xml" />
+  <problem_class id="AndroidLintKeyboardInaccessibleWidget" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Keyboard inaccessible widget</problem_class>
+  <hints />
+  <description>&lt;html&gt;'clickable' attribute found, please also add 'focusable'&lt;/html&gt;</description>
+  <highlighted_element>android:clickable=&quot;true&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>28</offset>
+  <length>24</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml</file>
+  <line>265</line>
+  <module>sicac.app.main</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/src/main/res/layout/gestionar_perfil_paciente.xml" />
+  <problem_class id="AndroidLintKeyboardInaccessibleWidget" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Keyboard inaccessible widget</problem_class>
+  <hints />
+  <description>&lt;html&gt;'clickable' attribute found, please also add 'focusable'&lt;/html&gt;</description>
+  <highlighted_element>android:clickable=&quot;true&quot;</highlighted_element>
+  <language>XML</language>
+  <offset>28</offset>
+  <length>24</length>
+</problem>
+</problems>

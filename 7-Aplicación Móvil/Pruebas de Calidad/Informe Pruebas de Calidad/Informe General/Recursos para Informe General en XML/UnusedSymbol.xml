@@ -1,0 +1,54 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>47</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.data.remote.models.TipoCitaRef" />
+  <problem_class id="UnusedSymbol" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused symbol</problem_class>
+  <description>Class &quot;TipoCitaRef&quot; is never used</description>
+  <highlighted_element>TipoCitaRef</highlighted_element>
+  <language>kotlin</language>
+  <offset>11</offset>
+  <length>11</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/Historial.kt</file>
+  <line>89</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.data.remote.models.HistorialMedicoItem" />
+  <problem_class id="UnusedSymbol" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused symbol</problem_class>
+  <description>Class &quot;HistorialMedicoItem&quot; is never used</description>
+  <highlighted_element>HistorialMedicoItem</highlighted_element>
+  <language>kotlin</language>
+  <offset>11</offset>
+  <length>19</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/data/remote/models/LoginRequest.kt</file>
+  <line>3</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.data.remote.models</package>
+  <entry_point TYPE="class" FQNAME="com.example.sicac.data.remote.models.LoginRequest" />
+  <problem_class id="UnusedSymbol" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused symbol</problem_class>
+  <description>Class &quot;LoginRequest&quot; is never used</description>
+  <highlighted_element>LoginRequest</highlighted_element>
+  <language>kotlin</language>
+  <offset>11</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/app/src/main/java/com/example/sicac/ui/RegistrarPaciente.kt</file>
+  <line>60</line>
+  <module>sicac.app.main</module>
+  <package>com.example.sicac.ui</package>
+  <entry_point TYPE="field" FQNAME="com.example.sicac.ui.RegistrarPaciente opcionesEstado" />
+  <problem_class id="UnusedSymbol" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused symbol</problem_class>
+  <description>Property &quot;opcionesEstado&quot; is never used</description>
+  <highlighted_element>opcionesEstado</highlighted_element>
+  <language>kotlin</language>
+  <offset>16</offset>
+  <length>14</length>
+</problem>
+</problems>
